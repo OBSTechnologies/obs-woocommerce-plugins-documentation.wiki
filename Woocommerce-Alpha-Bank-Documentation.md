@@ -39,6 +39,9 @@
 
 ![alt text](https://www.obstechnologies.com/wp-content/uploads/2016/04/woocommerce-alpha-bank-redirection.jpg "Alpha Bank Redirection")
 
+![alt text](https://www.obstechnologies.com/wp-content/uploads/2016/04/woocommerce-alpha-bank-redirection-masterpass.png "Alpha Bank Redirection MasterPass")
+
+
 Contact
 ----
 Επικοινωνήστε μαζί μας στο τηλέφωνο
