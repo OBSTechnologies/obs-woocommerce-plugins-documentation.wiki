@@ -1,6 +1,6 @@
 # WP Woocommerce NBG Bank e-commerce Plugin
 
-Η πύλη πληρωμών WP Woocommerce NBG Bank e-commerce δίνει την δυνατότητα να δέχεστε ηλεκτρονικές πληρωμές με πιστωτική, χρεωστική και προπληρωμένη κάρτα μέσω της Εθνικής Τράπεζας.
+Η πύλη πληρωμών [WP Woocommerce NBG Bank e-commerce Plugin](https://www.obstechnologies.com/shop/wp-woocommerce-nbg-bank-e-commerce-plugin/) δίνει την δυνατότητα να δέχεστε ηλεκτρονικές πληρωμές με πιστωτική, χρεωστική και προπληρωμένη κάρτα μέσω της Εθνικής Τράπεζας.
 
 # Εγκατάσταση
 
@@ -41,6 +41,9 @@
 
 ![alt text](https://www.obstechnologies.com/wp-content/uploads/2018/05/woocommerce-nbg-bank-redirection.jpg "NBG Payment Redirection")
 
+Purchase
+----
+[WP Woocommerce NBG Bank e-commerce Plugin](https://www.obstechnologies.com/shop/wp-woocommerce-nbg-bank-e-commerce-plugin/)
 
 Contact
 ----
