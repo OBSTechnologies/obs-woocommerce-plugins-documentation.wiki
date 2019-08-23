@@ -1,6 +1,6 @@
 # WP Woocommerce Alpha Bank e-commerce Plugin
 
-Η πύλη πληρωμών WP Woocommerce Alpha Bank e-commerce δίνει την δυνατότητα να δέχεστε ηλεκτρονικές πληρωμές με πιστωτική, χρεωστική και προπληρωμένη κάρτα μέσω της Alpha Bank.
+Η πύλη πληρωμών [WP Woocommerce Alpha Bank e-commerce Plugin](https://www.obstechnologies.com/shop/wp-woocommerce-alpha-bank-ecommerce-plugin-2/) δίνει την δυνατότητα να δέχεστε ηλεκτρονικές πληρωμές με πιστωτική, χρεωστική και προπληρωμένη κάρτα μέσω της Alpha Bank.
 
 # Εγκατάσταση
 
@@ -41,6 +41,9 @@
 
 ![alt text](https://www.obstechnologies.com/wp-content/uploads/2016/04/woocommerce-alpha-bank-redirection-masterpass.png "Alpha Bank Redirection MasterPass")
 
+Purchase
+----
+[WP Woocommerce Alpha Bank e-commerce Plugin](https://www.obstechnologies.com/shop/wp-woocommerce-alpha-bank-ecommerce-plugin-2/)
 
 Contact
 ----
